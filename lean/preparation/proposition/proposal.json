@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "prime(n)-1",
+      "id": "prime",
+      "lean_fragment": "Nat.nth Nat.Prime (n - 1) - 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "largest prime factors",
+      "id": "factor",
+      "lean_fragment": "primeFactors.sup id",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "prime(n+1)-1",
+      "id": "adjacent",
+      "lean_fragment": "shiftedLargest (n + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "absolute difference",
+      "id": "dist",
+      "lean_fragment": "Nat.dist (shiftedLargest n) (shiftedLargest (n + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many",
+      "id": "unbounded",
+      "lean_fragment": "∀ N : ℕ, ∃ n : ℕ, 2 ≤ n ∧ N < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "zeros in this sequence",
+      "id": "zeros",
+      "lean_fragment": "shiftedDistance n = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d53647e0912f6ab3a9044ef8329703abdc5c8479",
+  "reading": {
+    "en": {
+      "contribution": "Determine whether equality occurs at arbitrarily large indices.",
+      "credit": "Cino Hilliard asked the finiteness question in 2005. In 2015 Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini asked about infinitely many zeros. TerryFYL refuted Jon E. Schoenfield’s four-index conjecture. The contributor thesky1231 established at least six distinct indices. The proof by chelindos-eng uses the same factor as the earlier refutation.",
+      "motivation": "Subtract one from the consecutive primes one hundred thirteen and one hundred twenty-seven. Both results have largest prime factor seven. At least six distinct indices now give equal factors. Can this keep happening?",
+      "statement": "Are there infinitely many indices $n\\ge2$ with $D_n=0$? Equivalently, for every integer $N\\ge0$, is there an integer $n\\ge2$ with $n>N$ and $G_n=G_{n+1}$?",
+      "title": "Do consecutive primes minus one share their largest prime factor infinitely often?"
+    },
+    "zh": {
+      "contribution": "判断能否在任意大的下标之后再找到两个相等的最大素因子。",
+      "credit": "Cino Hilliard 于 2005 年提出有限性问题。Pratik Koirala、Otis Tweneboah、Nathan Fox 和 Eugene Fiorini 于 2015 年改问零项是否有无穷多个。TerryFYL 推翻了 Jon E. Schoenfield 关于只有四个下标的猜想。贡献者 thesky1231 证实至少有六个不同的下标。chelindos-eng 的证明采用了与先前反例相同的因子。",
+      "motivation": "一百一十三和一百二十七是相邻的素数。各减一后，两个数的最大素因子都是七。现在至少知道六个不同的下标会给出相等的因子。这种情形会一直出现吗？",
+      "statement": "是否有无穷多个下标 $n\\ge2$ 满足 $D_n=0$？等价地，对每个整数 $N\\ge0$，是否都存在整数 $n\\ge2$，使得 $n>N$ 且 $G_n=G_{n+1}$？",
+      "title": "相邻素数各减一后，最大素因子相同的情形有无穷多次吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-060834-5178-HilliardInfinitelyManyEqualPrimeFactors",
+  "review_scope": {
+    "boundary_cases": "Index two is included. A threshold of zero is allowed. Consecutiveness concerns the original primes. There is no condition on their gap.",
+    "correspondence": {
+      "conclusion": "Indices with equal largest prime factors are unbounded.",
+      "correspondence": "Infinitely many natural indices are equivalent to unbounded indices. A natural distance is zero exactly at equality. Subtracting one from each positive source index translates the prime numbering.",
+      "definitions": "The prime index is an integer at least two. The first prime has index one. Both predecessors are at least two and have prime divisors. The largest divisor among the prime factors is used each time. Distances and thresholds are nonnegative integers.",
+      "hypotheses": "Let $p_n$ denote the $n$th prime, with $p_1=2$. For each integer $n\\ge2$, let $G_n$ be the largest prime factor of $p_n-1$ and set\n$$D_n=|G_n-G_{n+1}|.$$\nThe primes used are consecutive. The subscript $n$ is the index of the smaller prime.",
+      "reviewer": "site-review-AITWlkAHet93UXtD5OkbNoN-N-UB336NB1UWBLTlNsM",
+      "scope": "Index two is included. A threshold of zero is allowed. Consecutiveness concerns the original primes. There is no condition on their gap.",
+      "source_statement": "Are there infinitely many indices $n\\ge2$ with $D_n=0$? Equivalently, for every integer $N\\ge0$, is there an integer $n\\ge2$ with $n>N$ and $G_n=G_{n+1}$?"
+    },
+    "dependencies": "Natural numbers, indexed primes, finite sets of prime factors, maximum, natural distance, order and list lookup.",
+    "domains": "The prime index is an integer at least two. The first prime has index one. Both predecessors are at least two and have prime divisors. The largest divisor among the prime factors is used each time. Distances and thresholds are nonnegative integers.",
+    "nonvacuity": "Every threshold has larger candidate indices. At the second index both factors are two. No hypothesis presupposes any additional equalities.",
+    "preparer": "site-publication-d53647e0912f6ab3a9044ef8329703abdc5c8479",
+    "reviewer": "site-review-AITWlkAHet93UXtD5OkbNoN-N-UB336NB1UWBLTlNsM",
+    "source_sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7",
+    "target_digest": "affae14df28f48c0117f64f8f27a53fe19174a81d35fd18948c3aa681ed9e9a6"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Cino Hilliard"
+    ],
+    "locator": "Koirala, Tweneboah, Fox and Fiorini, OEIS A260360, revision twenty-seven, lines five to seven, first question on infinitely many zeros.",
+    "path": "README.md",
+    "prior_credit": "Cino Hilliard asked the finiteness question in 2005. In 2015 Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini asked about infinitely many zeros. TerryFYL refuted Jon E. Schoenfield’s four-index conjecture. The contributor thesky1231 established at least six distinct indices. The proof by chelindos-eng uses the same factor as the earlier refutation.",
+    "revision": "d53647e0912f6ab3a9044ef8329703abdc5c8479",
+    "sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7"
+  },
+  "source_digest": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7",
+  "sources": {
+    "README.md": {
+      "sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Nth\nimport Mathlib.Data.Nat.PrimeFin\nimport Mathlib.Data.Nat.Dist\nimport Mathlib.Data.Finset.Lattice.Fold\n\nnoncomputable def shiftedLargest (n : ℕ) : ℕ :=\n  (Nat.nth Nat.Prime (n - 1) - 1).primeFactors.sup id\n\nnoncomputable def shiftedDistance (n : ℕ) : ℕ :=\n  Nat.dist (shiftedLargest n) (shiftedLargest (n + 1))\n\ndef wishpool_target_prop : Prop :=\n  ∀ N : ℕ, ∃ n : ℕ, 2 ≤ n ∧ N < n ∧ shiftedDistance n = 0\n",
+    "state": "preparing",
+    "target_digest": "affae14df28f48c0117f64f8f27a53fe19174a81d35fd18948c3aa681ed9e9a6"
+  },
+  "target_id": "proposition"
+}
