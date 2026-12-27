@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-060834-5178-HilliardInfinitelyManyEqualPrimeFactors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "affae14df28f48c0117f64f8f27a53fe19174a81d35fd18948c3aa681ed9e9a6",
+      "source": {
+        "revision": "d53647e0912f6ab3a9044ef8329703abdc5c8479",
+        "path": "README.md",
+        "sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7",
+        "authors": [
+          "Cino Hilliard"
+        ],
+        "locator": "Koirala, Tweneboah, Fox and Fiorini, OEIS A260360, revision twenty-seven, lines five to seven, first question on infinitely many zeros.",
+        "prior_credit": "Cino Hilliard asked the finiteness question in 2005. In 2015 Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini asked about infinitely many zeros. TerryFYL refuted Jon E. Schoenfield’s four-index conjecture. The contributor thesky1231 established at least six distinct indices. The proof by chelindos-eng uses the same factor as the earlier refutation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many indices $n\\ge2$ with $D_n=0$? Equivalently, for every integer $N\\ge0$, is there an integer $n\\ge2$ with $n>N$ and $G_n=G_{n+1}$?",
+          "title": "Do consecutive primes minus one share their largest prime factor infinitely often?",
+          "value": "Determine whether equality occurs at arbitrarily large indices."
+        },
+        "zh": {
+          "statement": "是否有无穷多个下标 $n\\ge2$ 满足 $D_n=0$？等价地，对每个整数 $N\\ge0$，是否都存在整数 $n\\ge2$，使得 $n>N$ 且 $G_n=G_{n+1}$？",
+          "title": "相邻素数各减一后，最大素因子相同的情形有无穷多次吗？",
+          "value": "判断能否在任意大的下标之后再找到两个相等的最大素因子。"
+        }
+      }
+    }
+  }
 }
