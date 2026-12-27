@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "affae14df28f48c0117f64f8f27a53fe19174a81d35fd18948c3aa681ed9e9a6",
-      "source": {
-        "revision": "d53647e0912f6ab3a9044ef8329703abdc5c8479",
-        "path": "README.md",
-        "sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7",
-        "authors": [
-          "Cino Hilliard"
-        ],
-        "locator": "Koirala, Tweneboah, Fox and Fiorini, OEIS A260360, revision twenty-seven, lines five to seven, first question on infinitely many zeros.",
-        "prior_credit": "Cino Hilliard asked the finiteness question in 2005. In 2015 Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini asked about infinitely many zeros. TerryFYL refuted Jon E. Schoenfield’s four-index conjecture. The contributor thesky1231 established at least six distinct indices. The proof by chelindos-eng uses the same factor as the earlier refutation."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many indices $n\\ge2$ with $D_n=0$? Equivalently, for every integer $N\\ge0$, is there an integer $n\\ge2$ with $n>N$ and $G_n=G_{n+1}$?",
@@ -35,7 +23,43 @@
           "title": "相邻素数各减一后，最大素因子相同的情形有无穷多次吗？",
           "value": "判断能否在任意大的下标之后再找到两个相等的最大素因子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Index two is included. A threshold of zero is allowed. Consecutiveness concerns the original primes. There is no condition on their gap.",
+        "correspondence": {
+          "conclusion": "Indices with equal largest prime factors are unbounded.",
+          "correspondence": "Infinitely many natural indices are equivalent to unbounded indices. A natural distance is zero exactly at equality. Subtracting one from each positive source index translates the prime numbering.",
+          "definitions": "The prime index is an integer at least two. The first prime has index one. Both predecessors are at least two and have prime divisors. The largest divisor among the prime factors is used each time. Distances and thresholds are nonnegative integers.",
+          "hypotheses": "Let $p_n$ denote the $n$th prime, with $p_1=2$. For each integer $n\\ge2$, let $G_n$ be the largest prime factor of $p_n-1$ and set\n$$D_n=|G_n-G_{n+1}|.$$\nThe primes used are consecutive. The subscript $n$ is the index of the smaller prime.",
+          "reviewer": "site-review-AITWlkAHet93UXtD5OkbNoN-N-UB336NB1UWBLTlNsM",
+          "scope": "Index two is included. A threshold of zero is allowed. Consecutiveness concerns the original primes. There is no condition on their gap.",
+          "source_statement": "Are there infinitely many indices $n\\ge2$ with $D_n=0$? Equivalently, for every integer $N\\ge0$, is there an integer $n\\ge2$ with $n>N$ and $G_n=G_{n+1}$?"
+        },
+        "dependencies": "Natural numbers, indexed primes, finite sets of prime factors, maximum, natural distance, order and list lookup.",
+        "domains": "The prime index is an integer at least two. The first prime has index one. Both predecessors are at least two and have prime divisors. The largest divisor among the prime factors is used each time. Distances and thresholds are nonnegative integers.",
+        "evidence": {
+          "audit_sha256": "1328b09c47843d1d7002ce766c4506f3b889abd72ef4950e087cc792c3897dbc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "403977da784ba054326785f0ac5124bc0764652f41616db735e420921c196613"
+        },
+        "nonvacuity": "Every threshold has larger candidate indices. At the second index both factors are two. No hypothesis presupposes any additional equalities.",
+        "preparer": "site-publication-d53647e0912f6ab3a9044ef8329703abdc5c8479",
+        "reviewer": "site-review-AITWlkAHet93UXtD5OkbNoN-N-UB336NB1UWBLTlNsM",
+        "source_sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7",
+        "target_digest": "affae14df28f48c0117f64f8f27a53fe19174a81d35fd18948c3aa681ed9e9a6"
+      },
+      "source": {
+        "authors": [
+          "Cino Hilliard"
+        ],
+        "locator": "Koirala, Tweneboah, Fox and Fiorini, OEIS A260360, revision twenty-seven, lines five to seven, first question on infinitely many zeros.",
+        "path": "README.md",
+        "prior_credit": "Cino Hilliard asked the finiteness question in 2005. In 2015 Pratik Koirala, Otis Tweneboah, Nathan Fox and Eugene Fiorini asked about infinitely many zeros. TerryFYL refuted Jon E. Schoenfield’s four-index conjecture. The contributor thesky1231 established at least six distinct indices. The proof by chelindos-eng uses the same factor as the earlier refutation.",
+        "revision": "d53647e0912f6ab3a9044ef8329703abdc5c8479",
+        "sha256": "2f7fb291910318dff6e34564fcf4e0178c4a41ad68c4917e487f8e58b94881c7"
+      },
+      "state": "ready",
+      "target_digest": "affae14df28f48c0117f64f8f27a53fe19174a81d35fd18948c3aa681ed9e9a6"
     }
   }
 }
