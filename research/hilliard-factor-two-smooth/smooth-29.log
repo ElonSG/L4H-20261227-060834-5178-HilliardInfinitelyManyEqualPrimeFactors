@@ -1,0 +1,15 @@
+factor=2 smooth=59 prime_endpoints=5 pairs=1
+factor=3 smooth=1081 prime_endpoints=137 pairs=0
+factor=5 smooth=9258 prime_endpoints=1094 pairs=1
+factor=7 smooth=51605 prime_endpoints=6353 pairs=1
+factor=11 smooth=194405 prime_endpoints=23760 pairs=0
+factor=13 smooth=619319 prime_endpoints=75539 pairs=0
+factor=17 smooth=1606544 prime_endpoints=192823 pairs=1
+factor=19 smooth=3799354 prime_endpoints=450729 pairs=0
+factor=23 smooth=7878551 prime_endpoints=920272 pairs=0
+factor=29 smooth=14518610 prime_endpoints=1659075 pairs=0
+Both prime endpoints at most 1000000000000000000.
+3 5 2
+113 127 7
+241 251 5
+1327 1361 17
